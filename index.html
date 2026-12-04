@@ -3,17 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171b17">
-  <meta name="description" content="Restaurante Paz. Acompanhe o perfil oficial e conheça o restaurante em Santana do Livramento, RS.">
+  <meta name="theme-color" content="#354735">
+  <meta name="description" content="Restaurante Paz. Conheça nossa apresentação e acompanhe as novidades no perfil oficial em Santana do Livramento, RS.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Restaurante Paz | Santana do Livramento">
-  <meta property="og:description" content="Restaurante Paz. Um convite para aproveitar bons momentos à mesa.">
+  <meta property="og:title" content="Restaurante Paz | Um lugar para apreciar">
+  <meta property="og:description" content="Uma pausa, bons momentos e o prazer de estar à mesa.">
   <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85">
   <title>Restaurante Paz | Santana do Livramento</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/main.js" defer></script>
 </head>
@@ -22,15 +23,15 @@
   <header class="site-header" id="topo">
     <div class="nav-wrap">
       <a class="brand" href="#topo" aria-label="Restaurante Paz, início">
-        <span class="brand-mark" aria-hidden="true">P<span>.</span></span>
-        <span class="brand-name">RESTAURANTE <strong>PAZ</strong></span>
+        <span class="brand-symbol" aria-hidden="true">p<span>.</span></span>
+        <span class="brand-copy"><strong>PAZ</strong><small>RESTAURANTE</small></span>
       </a>
       <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span>
       </button>
       <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
-        <a href="#sobre">O restaurante</a>
-        <a href="#galeria">Galeria</a>
+        <a href="#essencia">Nossa essência</a>
+        <a href="#galeria">Inspirações</a>
         <a href="#cardapio">Cardápio</a>
         <a class="nav-cta" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
       </nav>
@@ -38,92 +39,108 @@
   </header>
 
   <main id="conteudo">
-    <section class="hero">
-      <div class="hero-image" role="img" aria-label="Fotografia ilustrativa de uma mesa posta em restaurante"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content page-shell">
-        <p class="eyebrow"><span></span> SANTANA DO LIVRAMENTO · RS</p>
-        <h1>O prazer de<br>estar à <em>mesa.</em></h1>
-        <p class="hero-copy">Restaurante Paz. Um convite para fazer uma pausa e aproveitar bons momentos.</p>
-        <div class="hero-actions">
-          <a class="button button-light" href="#sobre">Conheça o Paz <span aria-hidden="true">↓</span></a>
-          <a class="text-link light-link" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">Acompanhe no Instagram <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <div class="hero-note"><span>01</span><span class="note-line"></span><span>RESTAURANTE PAZ</span></div>
-    </section>
-
-    <section class="intro section-pad" id="sobre">
-      <div class="page-shell intro-grid">
-        <div class="section-kicker"><span>01 / SOBRE</span><i></i></div>
-        <div class="intro-main">
-          <p class="eyebrow dark-eyebrow">UM NOME, UMA IDENTIDADE</p>
-          <h2>Bem-vindo ao<br><em>Restaurante Paz.</em></h2>
-          <div class="intro-bottom">
-            <p>Um espaço digital à altura do nome Paz. Explore esta apresentação e acompanhe os canais oficiais para conhecer as novidades diretamente do restaurante.</p>
-            <a class="text-link dark-link" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">Conheça o perfil oficial <span aria-hidden="true">↗</span></a>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-photo" role="img" aria-label="Ambiente de restaurante em fotografia ilustrativa"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-inner page-shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> SANTANA DO LIVRAMENTO · RS</p>
+          <p class="hero-overline">BEM-VINDO AO</p>
+          <h1 id="hero-title">Restaurante<br><em>Paz.</em></h1>
+          <p class="hero-description">Um convite para desacelerar, apreciar e aproveitar o prazer de estar à mesa.</p>
+          <div class="hero-actions">
+            <a class="button button-cream" href="#essencia">Explore o Paz <span aria-hidden="true">↓</span></a>
+            <a class="under-link" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">Acompanhe no Instagram <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="intro-stamp" aria-hidden="true"><span>P</span><small>RESTAURANTE<br>PAZ</small></div>
+        <div class="hero-side-note"><span class="side-index">01</span><span class="side-rule"></span><span>UM LUGAR PARA APRECIAR</span></div>
+      </div>
+      <div class="hero-bottom page-shell"><span>PAZ, À MESA.</span><span>ROLE PARA DESCOBRIR <b>↓</b></span></div>
+    </section>
+
+    <section class="essence section-pad" id="essencia">
+      <div class="page-shell">
+        <div class="section-topline"><span>01 / NOSSA ESSÊNCIA</span><span class="topline-dash"></span><span>SOBRE O PAZ</span></div>
+        <div class="essence-layout">
+          <div class="essence-heading">
+            <p class="eyebrow eyebrow-olive">MAIS QUE UM NOME</p>
+            <h2>Um respiro<br>no meio da<br><em>rotina.</em></h2>
+          </div>
+          <div class="essence-detail">
+            <div class="essence-image-wrap">
+              <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85" alt="Mesa de restaurante com louças e iluminação acolhedora, imagem ilustrativa" loading="lazy">
+              <span class="image-index">PAZ / 01</span>
+            </div>
+            <div class="essence-text">
+              <span class="mini-mark">P.</span>
+              <div>
+                <h3>O prazer de estar à mesa.</h3>
+                <p>Esta é uma apresentação digital do Restaurante Paz. Um espaço para conhecer a identidade do restaurante e encontrar o caminho até suas novidades e informações oficiais.</p>
+                <a class="under-link under-link-dark" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">Descubra no perfil oficial <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="visual-section" id="galeria">
+    <section class="gallery section-pad" id="galeria">
       <div class="page-shell">
-        <div class="visual-heading">
-          <div><p class="eyebrow"><span></span> 02 / INSPIRAÇÃO</p><h2>Uma experiência<br>que começa <em>pelos sentidos.</em></h2></div>
-          <p class="visual-description">Uma seleção visual de referências gastronômicas para apresentar a atmosfera desta demonstração.</p>
+        <div class="section-topline section-topline-light"><span>02 / INSPIRAÇÕES</span><span class="topline-dash"></span><span>ATMOSFERA & GASTRONOMIA</span></div>
+        <div class="gallery-heading">
+          <h2>Detalhes que<br>abrem o <em>apetite.</em></h2>
+          <p>Uma seleção de referências visuais para traduzir a proposta desta demonstração. As imagens reais do restaurante poderão entrar nesta galeria na próxima etapa.</p>
         </div>
-        <div class="photo-grid">
-          <figure class="photo-card photo-large">
-            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85" alt="Composição gastronômica colorida, fotografia ilustrativa" loading="lazy">
-            <figcaption><span>01</span> CORES & SABORES <small>IMAGEM ILUSTRATIVA</small></figcaption>
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card-main">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Prato colorido em composição gastronômica, fotografia ilustrativa" loading="lazy">
+            <figcaption><span>01</span><b>CORES & SABORES</b><small>REFERÊNCIA VISUAL</small></figcaption>
           </figure>
-          <figure class="photo-card photo-tall">
-            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Prato gastronômico em apresentação cuidadosa, fotografia ilustrativa" loading="lazy">
-            <figcaption><span>02</span> DETALHES À MESA <small>IMAGEM ILUSTRATIVA</small></figcaption>
+          <figure class="gallery-card gallery-card-small">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Prato servido em mesa, fotografia ilustrativa" loading="lazy">
+            <figcaption><span>02</span><b>FEITO PARA APRECIAR</b><small>REFERÊNCIA VISUAL</small></figcaption>
           </figure>
-          <figure class="photo-card photo-wide">
-            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85" alt="Ambiente de restaurante com mesa posta, fotografia ilustrativa" loading="lazy">
-            <figcaption><span>03</span> O PRAZER DE COMPARTILHAR <small>IMAGEM ILUSTRATIVA</small></figcaption>
+          <figure class="gallery-card gallery-card-wide">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85" alt="Interior de restaurante com mesas preparadas, fotografia ilustrativa" loading="lazy">
+            <figcaption><span>03</span><b>O CLIMA CERTO</b><small>REFERÊNCIA VISUAL</small></figcaption>
           </figure>
         </div>
-        <p class="image-disclaimer">As fotografias desta página são referências visuais ilustrativas e não representam imagens reais do Restaurante Paz.</p>
+        <p class="gallery-disclaimer">As fotografias são ilustrativas e não representam o espaço, os pratos ou os serviços reais do Restaurante Paz.</p>
       </div>
     </section>
 
     <section class="menu-section section-pad" id="cardapio">
-      <div class="page-shell menu-grid">
-        <div class="section-kicker"><span>03 / CARDÁPIO</span><i></i></div>
-        <div class="menu-content">
-          <p class="eyebrow dark-eyebrow">DIRETO DA FONTE</p>
-          <h2>O que vai à mesa<br>merece ser <em>bem apresentado.</em></h2>
-          <p class="menu-copy">Consulte as publicações do Restaurante Paz para ver as informações e novidades divulgadas pelo próprio estabelecimento. O cardápio detalhado será incorporado a esta página após validação oficial.</p>
-          <a class="button button-dark" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">Ver publicações oficiais <span aria-hidden="true">↗</span></a>
+      <div class="page-shell menu-layout">
+        <div class="menu-stamp" aria-hidden="true"><span>P.</span><small>RESTAURANTE<br>PAZ</small></div>
+        <div class="menu-main">
+          <div class="section-topline"><span>03 / CARDÁPIO</span><span class="topline-dash"></span><span>INFORMAÇÃO OFICIAL</span></div>
+          <p class="eyebrow eyebrow-olive">CADA DETALHE IMPORTA</p>
+          <h2>O que vai à mesa<br>começa com <em>curiosidade.</em></h2>
+          <p class="menu-description">Estamos preparando este espaço para apresentar o cardápio com fidelidade. Enquanto isso, consulte as publicações do próprio Restaurante Paz para conferir as opções e novidades atualizadas.</p>
+          <a class="button button-olive" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">Ver perfil oficial <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="menu-aside"><span class="menu-monogram">P.</span><span class="aside-caption">RESTAURANTE PAZ<br>SANTANA DO LIVRAMENTO</span></div>
       </div>
     </section>
 
-    <section class="social-section">
-      <div class="social-bg"></div>
-      <div class="page-shell social-content">
-        <p class="eyebrow"><span></span> FIQUE POR PERTO</p>
-        <h2>Acompanhe o<br><em>Restaurante Paz.</em></h2>
-        <p>Novidades e informações diretamente no perfil oficial.</p>
-        <a class="button button-light" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">Seguir no Instagram <span aria-hidden="true">↗</span></a>
-        <span class="social-handle">@pazrestauranteecafeteria</span>
+    <section class="social">
+      <div class="social-image" aria-hidden="true"></div>
+      <div class="social-overlay" aria-hidden="true"></div>
+      <div class="page-shell social-inner">
+        <p class="eyebrow"><span class="eyebrow-line"></span> SIGA ESSA CONVERSA</p>
+        <h2>O próximo capítulo<br>está no <em>Instagram.</em></h2>
+        <p>Acompanhe o perfil oficial do Restaurante Paz e fique por dentro das publicações.</p>
+        <a class="button button-cream" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">Acompanhar @pazrestauranteecafeteria <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="page-shell footer-top">
-      <a class="brand footer-brand" href="#topo" aria-label="Restaurante Paz, voltar ao início"><span class="brand-mark">P<span>.</span></span><span class="brand-name">RESTAURANTE <strong>PAZ</strong></span></a>
+    <div class="page-shell footer-main">
+      <a class="brand footer-brand" href="#topo" aria-label="Restaurante Paz, voltar ao início"><span class="brand-symbol">p<span>.</span></span><span class="brand-copy"><strong>PAZ</strong><small>RESTAURANTE</small></span></a>
       <p>SANTANA DO LIVRAMENTO <span>·</span> RIO GRANDE DO SUL</p>
-      <a class="footer-instagram" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+      <a class="footer-social" href="https://www.instagram.com/pazrestauranteecafeteria/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
     </div>
-    <div class="page-shell footer-bottom"><span>© <span id="year">2026</span> Restaurante Paz</span><a href="#topo">VOLTAR AO TOPO ↑</a></div>
+    <div class="page-shell footer-bottom"><span>© <span id="year">2026</span> Restaurante Paz</span><a href="#topo">VOLTAR AO INÍCIO ↑</a><span>FEITO PARA APRECIAR.</span></div>
   </footer>
 </body>
 </html>
