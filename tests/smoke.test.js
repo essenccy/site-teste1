@@ -16,7 +16,7 @@ test('documento principal tem idioma, viewport, título e descrição', () => {
 });
 
 test('navegação aponta para seções existentes', () => {
-  for (const id of ['conteudo', 'essencia', 'galeria', 'cardapio', 'topo']) {
+  for (const id of ['conteudo', 'sobre', 'ambiente', 'visite', 'topo']) {
     assert.match(html, new RegExp('id="' + id + '"'));
   }
 });
@@ -27,16 +27,16 @@ test('links externos usam proteção para nova aba', () => {
   externalLinks.forEach(link => assert.match(link, /rel="noopener noreferrer"/));
 });
 
-test('fotografias do Restaurante Paz têm texto alternativo e crédito de origem', () => {
+test('fotografias reais associadas ao Restaurante Paz têm texto alternativo e crédito', () => {
   assert.match(html, /img02\.restaurantguru\.com\/c621-Restaurante-e-Cafeteria-Paz-Santana-do-Livramento-interior\.jpg/);
   assert.match(html, /img\.restaurantguru\.com\/r68b-Restaurante-Paz-design\.jpg/);
-  assert.match(html, /Fotos: Restaurant Guru/);
-  assert.match(html, /restaurantguru\.com\.br\/Restaurante-Paz-Santana-do-Livramento/);
-  assert.match(html, /alt="Salão interno e buffet do Restaurante Paz"/);
+  assert.match(html, /Restaurant Guru/);
+  assert.match(html, /alt="Registros do interior, salão e buffet do Restaurante Paz"/);
+  assert.doesNotMatch(html, /images\.unsplash\.com/);
 });
 
-test('não publica telefone, endereço, preço ou WhatsApp não confirmados', () => {
-  assert.doesNotMatch(html, /wa\.me|api\.whatsapp|tel:|Rua Silveira|R\$\s?\d/i);
+test('não publica telefone ou preços não confirmados', () => {
+  assert.doesNotMatch(html, /wa\.me|api\.whatsapp|tel:|R\$\s?\d/i);
 });
 
 test('recursos locais referenciados existem', () => {
