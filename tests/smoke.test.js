@@ -27,10 +27,12 @@ test('links externos usam proteção para nova aba', () => {
   externalLinks.forEach(link => assert.match(link, /rel="noopener noreferrer"/));
 });
 
-test('fotografias estão identificadas como ilustrativas', () => {
-  assert.match(html, /não representam o espaço, os pratos ou os serviços reais do Restaurante Paz/i);
-  assert.match(html, /REFERÊNCIA VISUAL/);
-  assert.match(html, /alt="[^"]+"/);
+test('fotografias do Restaurante Paz têm texto alternativo e crédito de origem', () => {
+  assert.match(html, /img02\.restaurantguru\.com\/c621-Restaurante-e-Cafeteria-Paz-Santana-do-Livramento-interior\.jpg/);
+  assert.match(html, /img\.restaurantguru\.com\/r68b-Restaurante-Paz-design\.jpg/);
+  assert.match(html, /Fotos: Restaurant Guru/);
+  assert.match(html, /restaurantguru\.com\.br\/Restaurante-Paz-Santana-do-Livramento/);
+  assert.match(html, /alt="Salão interno e buffet do Restaurante Paz"/);
 });
 
 test('não publica telefone, endereço, preço ou WhatsApp não confirmados', () => {
