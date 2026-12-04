@@ -40,3 +40,13 @@ body{font-size:16px}
 
 /* Hero usa a fotografia limpa do ambiente; evitar recorte lateral artificial */
 .hero-image img{width:100%;object-fit:cover;object-position:center}
+
+/* Imagens seguras: recortes isolados da foto do ambiente, sem a arte promocional do garçom */
+.hero-image{background-image:url("https://img02.restaurantguru.com/c621-Restaurante-e-Cafeteria-Paz-Santana-do-Livramento-interior.jpg");background-size:200% 200%;background-position:0 0}
+.hero-image img{display:none}
+.photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.photo-tile{min-height:360px;position:relative;overflow:hidden;background-image:url("https://img02.restaurantguru.com/c621-Restaurante-e-Cafeteria-Paz-Santana-do-Livramento-interior.jpg");background-size:200% 200%;background-repeat:no-repeat}
+.photo-entrance{background-position:0 0}
+.photo-buffet{background-position:0 100%}
+.photo-tile span{position:absolute;left:18px;bottom:18px;background:var(--lime);color:var(--ink);padding:9px 13px;font-size:11px;font-weight:800;letter-spacing:1.5px}
+@media(max-width:600px){.photo-pair{grid-template-columns:1fr}.photo-tile{min-height:280px}}
