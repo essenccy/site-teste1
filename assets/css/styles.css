@@ -37,3 +37,6 @@ body{font-size:16px}
   .visit-copy>p{font-size:14px}
   .footer>p,.footer-social,.footer>small{font-size:9px}
 }
+
+/* Hero usa a fotografia limpa do ambiente; evitar recorte lateral artificial */
+.hero-image img{width:100%;object-fit:cover;object-position:center}
