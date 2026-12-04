@@ -16,7 +16,7 @@ test('documento principal tem idioma, viewport, título e descrição', () => {
 });
 
 test('navegação aponta para seções existentes', () => {
-  for (const id of ['conteudo', 'sobre', 'galeria', 'cardapio', 'topo']) {
+  for (const id of ['conteudo', 'essencia', 'galeria', 'cardapio', 'topo']) {
     assert.match(html, new RegExp('id="' + id + '"'));
   }
 });
