@@ -28,8 +28,8 @@ test('links externos usam proteção para nova aba', () => {
 });
 
 test('fotografias estão identificadas como ilustrativas', () => {
-  assert.match(html, /não representam imagens reais do Restaurante Paz/i);
-  assert.match(html, /IMAGEM ILUSTRATIVA/);
+  assert.match(html, /não representam o espaço, os pratos ou os serviços reais do Restaurante Paz/i);
+  assert.match(html, /REFERÊNCIA VISUAL/);
   assert.match(html, /alt="[^"]+"/);
 });
 
